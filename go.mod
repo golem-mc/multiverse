@@ -3,7 +3,7 @@ module github.com/golem-mc/multiverse
 go 1.27.4
 
 require (
-	github.com/golem-mc/golem v0.2.1-0.20261204000447-1752788eeb23
+	github.com/golem-mc/golem v0.2.1-0.20261204022758-d26fb02dc962
 	github.com/golem-mc/vault v0.1.0
 	github.com/google/uuid v1.6.0
 	go.yaml.in/yaml/v4 v4.0.0
