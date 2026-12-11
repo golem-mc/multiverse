@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.1.1](https://github.com/golem-mc/multiverse/compare/v0.1.0...v0.1.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update github.com/golem-mc/golem digest to 04d8cc0 ([#53](https://github.com/golem-mc/multiverse/issues/53)) ([176dee1](https://github.com/golem-mc/multiverse/commit/176dee1198ada41cfa004076f8083a662bcfb976))
+* **deps:** update github.com/golem-mc/golem digest to 06ba38a ([#76](https://github.com/golem-mc/multiverse/issues/76)) ([74b4b3c](https://github.com/golem-mc/multiverse/commit/74b4b3cb81168c15c043a7530ea1d9a5fb936d42))
+* **deps:** update github.com/golem-mc/golem digest to 120d747 ([#65](https://github.com/golem-mc/multiverse/issues/65)) ([9a6aa1e](https://github.com/golem-mc/multiverse/commit/9a6aa1e156b11ce1449a88c45f0abd6395a6eaad))
+* **deps:** update github.com/golem-mc/golem digest to 1752788 ([#61](https://github.com/golem-mc/multiverse/issues/61)) ([7954530](https://github.com/golem-mc/multiverse/commit/7954530ef4a91b7ed4975f3ae29d0f5d54797898))
+* **deps:** update github.com/golem-mc/golem digest to 2d9b4a3 ([#67](https://github.com/golem-mc/multiverse/issues/67)) ([d946dc2](https://github.com/golem-mc/multiverse/commit/d946dc26cede63092b1d7a504261a7f69f5876df))
+* **deps:** update github.com/golem-mc/golem digest to 34cbef3 ([#71](https://github.com/golem-mc/multiverse/issues/71)) ([9a25e63](https://github.com/golem-mc/multiverse/commit/9a25e63bb9a2d66fa8044ef521c033edb429fd7f))
+* **deps:** update github.com/golem-mc/golem digest to 3c6c83d ([#57](https://github.com/golem-mc/multiverse/issues/57)) ([62e203d](https://github.com/golem-mc/multiverse/commit/62e203dcd215278bf0691e71918a22deb640b01d))
+* **deps:** update github.com/golem-mc/golem digest to 59ed766 ([#54](https://github.com/golem-mc/multiverse/issues/54)) ([e4501d1](https://github.com/golem-mc/multiverse/commit/e4501d1507d21c3eaaa4e52b9615d811e53fad1d))
+* **deps:** update github.com/golem-mc/golem digest to 7317eeb ([#59](https://github.com/golem-mc/multiverse/issues/59)) ([9b87c7f](https://github.com/golem-mc/multiverse/commit/9b87c7f8ca87fefe753d84a8d1d421c2d1d6cd93))
+* **deps:** update github.com/golem-mc/golem digest to 74a3a4d ([#55](https://github.com/golem-mc/multiverse/issues/55)) ([cd59d07](https://github.com/golem-mc/multiverse/commit/cd59d07967c8a0c4f7ce04399686ae8a0bf34f65))
+* **deps:** update github.com/golem-mc/golem digest to 7835212 ([#72](https://github.com/golem-mc/multiverse/issues/72)) ([780b280](https://github.com/golem-mc/multiverse/commit/780b28021ab66aea956f8202934a262fa5c6678b))
+* **deps:** update github.com/golem-mc/golem digest to 88fc5ba ([#60](https://github.com/golem-mc/multiverse/issues/60)) ([8d4b882](https://github.com/golem-mc/multiverse/commit/8d4b882fa2daa224147cb1f9d051810135231628))
+* **deps:** update github.com/golem-mc/golem digest to 8bcf980 ([#68](https://github.com/golem-mc/multiverse/issues/68)) ([37f8917](https://github.com/golem-mc/multiverse/commit/37f89178aadd62ed37e0066cf16d40924c7d73d0))
+* **deps:** update github.com/golem-mc/golem digest to bf626c7 ([#74](https://github.com/golem-mc/multiverse/issues/74)) ([df96359](https://github.com/golem-mc/multiverse/commit/df9635957c8c54863568e7a0bcd815b36fc8bf62))
+* **deps:** update github.com/golem-mc/golem digest to cb8de96 ([#66](https://github.com/golem-mc/multiverse/issues/66)) ([bb824cb](https://github.com/golem-mc/multiverse/commit/bb824cb5b98aa4f2848e0f471f93f45c95d88214))
+* **deps:** update github.com/golem-mc/golem digest to d26fb02 ([#62](https://github.com/golem-mc/multiverse/issues/62)) ([ef18f13](https://github.com/golem-mc/multiverse/commit/ef18f13c640d0a6a5c9796675a5d64cdf5cf1d98))
+* **deps:** update github.com/golem-mc/golem digest to de643bb ([#63](https://github.com/golem-mc/multiverse/issues/63)) ([9e533b3](https://github.com/golem-mc/multiverse/commit/9e533b39481fafdc4e263991169e46a6eef817cd))
+* **deps:** update github.com/golem-mc/golem digest to ea0280a ([#70](https://github.com/golem-mc/multiverse/issues/70)) ([528a071](https://github.com/golem-mc/multiverse/commit/528a0711fb9ed3090551b2d81346d715224142bc))
+* **deps:** update github.com/golem-mc/golem digest to f186381 ([#56](https://github.com/golem-mc/multiverse/issues/56)) ([c6a6060](https://github.com/golem-mc/multiverse/commit/c6a6060b49afc04444977406b687d47879c9bab4))
+* **deps:** update github.com/golem-mc/golem digest to fd226fd ([#64](https://github.com/golem-mc/multiverse/issues/64)) ([1b1eda6](https://github.com/golem-mc/multiverse/commit/1b1eda6b53559e364f4eed12d715d86f83a8f1d4))
+* **deps:** update golem ([#39](https://github.com/golem-mc/multiverse/issues/39)) ([1d345bf](https://github.com/golem-mc/multiverse/commit/1d345bf68dd4802499163575e3f8e0c5c0c99721))
+* **deps:** update module github.com/golem-mc/golem to v0.2.0 ([#51](https://github.com/golem-mc/multiverse/issues/51)) ([586904e](https://github.com/golem-mc/multiverse/commit/586904ea13553d807b063b7296b9ac09c72f0569))
+* **deps:** update module github.com/golem-mc/vault to v0.1.0 ([#42](https://github.com/golem-mc/multiverse/issues/42)) ([ea9f278](https://github.com/golem-mc/multiverse/commit/ea9f2783e2ef9829096236970209b779e2a2352c))
+* import world folders from the server directory ([#52](https://github.com/golem-mc/multiverse/issues/52)) ([4f29790](https://github.com/golem-mc/multiverse/commit/4f297907c7dd3b3ffbbb0db963ced14f4f08806b))
+* localize command usage and argument error prefixes ([#49](https://github.com/golem-mc/multiverse/issues/49)) ([1e2a31e](https://github.com/golem-mc/multiverse/commit/1e2a31e1acb1e38ec287ed09c8f79a9a78bc4d52))
+* match paper command argument error formatting ([#48](https://github.com/golem-mc/multiverse/issues/48)) ([2047315](https://github.com/golem-mc/multiverse/commit/20473159afd6626a838752f81476847d3818b764))
+* show create-group usage with worlds before shares ([#45](https://github.com/golem-mc/multiverse/issues/45)) ([f40b545](https://github.com/golem-mc/multiverse/commit/f40b545a68b25fe614e56049ef2fd52ff819745f))
+
 ## 0.1.0 (2026-11-21)
 
 
