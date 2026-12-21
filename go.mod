@@ -3,7 +3,7 @@ module github.com/golem-mc/multiverse
 go 1.27.5
 
 require (
-	github.com/golem-mc/golem v0.2.1-0.20261214023840-548c06290d15
+	github.com/golem-mc/golem v0.2.1-0.20261221034653-010899d0d734
 	github.com/golem-mc/vault v0.1.0
 	github.com/google/uuid v1.6.0
 	go.yaml.in/yaml/v4 v4.0.0
@@ -12,7 +12,7 @@ require (
 require (
 	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/magiconair/properties v1.19.0 // indirect
-	github.com/pierrec/lz4/v4 v4.1.35 // indirect
+	github.com/pierrec/lz4/v4 v4.2.0 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.49.0 // indirect
